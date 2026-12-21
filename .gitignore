@@ -1,0 +1,9 @@
+﻿.vscode/
+.idea/
+*.exe
+*.out
+*.o
+.DS_Store
+*.obj
+*.pdb
+*.ilk
