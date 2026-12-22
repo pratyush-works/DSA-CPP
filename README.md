@@ -77,3 +77,9 @@ A collection of Data Structures and Algorithms problems solved in C++.
 - Solutions are implemented in C++.
 - Topic classifications may be refined as the collection grows.
 - Problem-specific explanations and complexity analysis will be added progressively.
+
+## Current Focus
+
+- Strengthening C++ fundamentals.
+- Practising Data Structures and Algorithms.
+- Improving problem-solving efficiency.
