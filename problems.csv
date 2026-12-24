@@ -49,3 +49,6 @@ valid_palindrome,Strings,Strings/valid_palindrome.cpp
 3sum,Two-Pointers,Two-Pointers/3sum.cpp
 all_subsequences_of_a_string,Recursion,Recursion/all_subsequences_of_a_string.cpp
 letter_combination_of_a_phone_number,Recursion,Recursion/letter_combination_of_a_phone_number.cpp
+count_good_numbers,Recursion,Recursion/count_good_numbers.cpp   
+permutations,Recursion,Recursion/permutations.cpp
+reverse_a_stack,Recursion,Recursion/reverse_a_stack.cpp
