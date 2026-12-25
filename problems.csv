@@ -52,3 +52,7 @@ letter_combination_of_a_phone_number,Recursion,Recursion/letter_combination_of_a
 count_good_numbers,Recursion,Recursion/count_good_numbers.cpp   
 permutations,Recursion,Recursion/permutations.cpp
 reverse_a_stack,Recursion,Recursion/reverse_a_stack.cpp
+Check if_there_exist_a_subsequence_with_sum_K,Recursion,Check if_there_exist_a_subsequence_with_sum_K.cpp
+combination_sum_ii.cpp,Recursion,combination_sum_ii.cpp
+combination_sum,Recursion,combination_sum.cpp
+Check if_there_exist_a_subsequence_with_sum_K,Recursion,Check if_there_exist_a_subsequence_with_sum_K.cpp

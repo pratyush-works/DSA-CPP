@@ -4,7 +4,7 @@ A collection of Data Structures and Algorithms problems solved in C++.
 
 ## Repository Statistics
 
-- Total solutions: 53
+- Total solutions: 57
 - Language: C++
 - Platform: LeetCode
 
@@ -15,7 +15,7 @@ A collection of Data Structures and Algorithms problems solved in C++.
 - **Dynamic-Programming:** 1 problems
 - **Hashing:** 4 problems
 - **Mathematics:** 2 problems
-- **Recursion:** 8 problems
+- **Recursion:** 12 problems
 - **Strings:** 11 problems
 - **Two-Pointers:** 1 problems
 
@@ -76,6 +76,11 @@ A collection of Data Structures and Algorithms problems solved in C++.
 | count_good_numbers | Recursion | [View](Recursion/count_good_numbers.cpp) |
 | permutations | Recursion | [View](Recursion/permutations.cpp) |
 | reverse_a_stack | Recursion | [View](Recursion/reverse_a_stack.cpp) |
+| Check if_there_exist_a_subsequence_with_sum_K | Recursion | [View](Recursion/Check%20if_there_exist_a_subsequence_with_sum_K.cpp) |
+| combination_sum | Recursion | [View](Recursion/combination_sum.cpp) |
+| combination_sum_ii | Recursion | [View](Recursion/combination_sum_ii.cpp) |
+| Generate_Binary_Strings_Without_Consecutive_1s | Recursion | [View](Recursion/Generate_Binary_Strings_Without_Consecutive_1s.cpp) |
+
 ## Notes
 
 - Solutions are implemented in C++.
